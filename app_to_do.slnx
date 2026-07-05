@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../DogService.WCF/DogService.WCF.csproj" Id="626e6c4c-5af2-4303-b23c-8b76852eff63" />
+  <Project Path="app_to_do.csproj" />
+</Solution>

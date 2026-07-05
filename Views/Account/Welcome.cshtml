@@ -1,0 +1,38 @@
+﻿@{
+    ViewData["Title"] = "Bienvenido";
+}
+
+<link rel="stylesheet" href="~/css/welcome.css" />
+
+<div class="welcome-container">
+
+    <div class="welcome-card">
+        <h1>Bienvenido al sistema</h1>
+        @if (ViewBag.Usuario != null)
+        {
+            <p class="usuario">@ViewBag.Usuario</p>
+        }
+        <p class="status">Inicio de sesión correcto</p>
+    </div>
+
+    <div class="dog-card">
+        <h2>Perrito del día</h2>
+
+        @if (!string.IsNullOrWhiteSpace(ViewBag.ImagenPerrito as string))
+        {
+            <img src="@ViewBag.ImagenPerrito" alt="Perrito del día" class="dog-image" />
+        }
+        else
+        {
+            <div class="dog-error">@ViewBag.MensajePerrito</div>
+        }
+
+        <form asp-controller="Account" asp-action="Welcome" method="get" style="display:inline;">
+            <button type="submit" class="btn-perrito">Ver otro perrito</button>
+        </form>
+
+        <br />
+        <a asp-controller="Account" asp-action="Login" class="link-logout">Cerrar sesión</a>
+    </div>
+
+</div>

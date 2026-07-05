@@ -1,0 +1,387 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marci\\source\\repos\\app_to_do\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{626E6C4C-5AF2-4303-B23C-8B76852EFF63}|..\\DogService.WCF\\DogService.WCF.csproj|c:\\users\\marci\\source\\repos\\dogservice.wcf\\idogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626E6C4C-5AF2-4303-B23C-8B76852EFF63}|..\\DogService.WCF\\DogService.WCF.csproj|c:\\users\\marci\\source\\repos\\dogservice.wcf\\dogservice.svc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626E6C4C-5AF2-4303-B23C-8B76852EFF63}|..\\DogService.WCF\\DogService.WCF.csproj|c:\\users\\marci\\source\\repos\\dogservice.wcf\\dogapiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\services\\dogwcfclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:services\\dogwcfclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\models\\dogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:models\\dogviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\controllers\\dogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:controllers\\dogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\dog.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:wwwroot\\css\\dog.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626E6C4C-5AF2-4303-B23C-8B76852EFF63}|..\\DogService.WCF\\DogService.WCF.csproj|c:\\users\\marci\\source\\repos\\dogservice.wcf\\iservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\welcome.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:wwwroot\\css\\welcome.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:wwwroot\\css\\login.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626E6C4C-5AF2-4303-B23C-8B76852EFF63}|..\\DogService.WCF\\DogService.WCF.csproj|c:\\users\\marci\\source\\repos\\dogservice.wcf\\dogservice.svc||{FB9167C9-D3B8-4EDA-8083-9AF6B6F6DA62}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{626E6C4C-5AF2-4303-B23C-8B76852EFF63}|..\\DogService.WCF\\DogService.WCF.csproj|c:\\users\\marci\\source\\repos\\dogservice.wcf\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\views\\account\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:views\\account\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\app_to_do.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:app_to_do.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|c:\\users\\marci\\source\\repos\\app_to_do\\views\\dog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8BAAB7BC-5EF8-90B5-15DD-11C963D1D1DC}|app_to_do.csproj|solutionrelative:views\\dog\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/pruebas/True/SqlTable/dbo.tbl_usuarios.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 320,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-03T22:20:53.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T02:58:14.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DogService.svc.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\DogService.svc.cs",
+              "RelativeDocumentMoniker": "..\\DogService.WCF\\DogService.svc.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\DogService.svc.cs",
+              "RelativeToolTip": "..\\DogService.WCF\\DogService.svc.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T14:24:28.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DogApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\DogApiResponse.cs",
+              "RelativeDocumentMoniker": "..\\DogService.WCF\\DogApiResponse.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\DogApiResponse.cs",
+              "RelativeToolTip": "..\\DogService.WCF\\DogApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T14:02:39.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IDogService.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\IDogService.cs",
+              "RelativeDocumentMoniker": "..\\DogService.WCF\\IDogService.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\IDogService.cs",
+              "RelativeToolTip": "..\\DogService.WCF\\IDogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T14:24:11.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DogWcfClientService.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Services\\DogWcfClientService.cs",
+              "RelativeDocumentMoniker": "Services\\DogWcfClientService.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Services\\DogWcfClientService.cs",
+              "RelativeToolTip": "Services\\DogWcfClientService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T01:38:20.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T00:57:27.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Models\\DogViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\DogViewModel.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Models\\DogViewModel.cs",
+              "RelativeToolTip": "Models\\DogViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T01:37:15.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DogController.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Controllers\\DogController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DogController.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Controllers\\DogController.cs",
+              "RelativeToolTip": "Controllers\\DogController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T02:22:06.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-28T03:42:41.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "dog.css",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\dog.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\dog.css",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\dog.css",
+              "RelativeToolTip": "wwwroot\\css\\dog.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-28T04:36:07.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-05T05:13:53.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "welcome.css",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\welcome.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\welcome.css",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\welcome.css",
+              "RelativeToolTip": "wwwroot\\css\\welcome.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-05T04:26:20.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "login.css",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\login.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\login.css",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\wwwroot\\css\\login.css",
+              "RelativeToolTip": "wwwroot\\css\\login.css",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAkwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-05T04:38:27.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IService1.cs",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\IService1.cs",
+              "RelativeDocumentMoniker": "..\\DogService.WCF\\IService1.cs",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\IService1.cs",
+              "RelativeToolTip": "..\\DogService.WCF\\IService1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T14:22:17.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Welcome.cshtml",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Views\\Account\\Welcome.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Welcome.cshtml",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Views\\Account\\Welcome.cshtml",
+              "RelativeToolTip": "Views\\Account\\Welcome.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAiwB8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-29T13:34:35.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DogService.svc",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\DogService.svc",
+              "RelativeDocumentMoniker": "..\\DogService.WCF\\DogService.svc",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\DogService.svc",
+              "RelativeToolTip": "..\\DogService.WCF\\DogService.svc",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003504|",
+              "WhenOpened": "2026-06-29T14:24:40.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\Web.config",
+              "RelativeDocumentMoniker": "..\\DogService.WCF\\Web.config",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\DogService.WCF\\Web.config",
+              "RelativeToolTip": "..\\DogService.WCF\\Web.config",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-29T14:23:58.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "app_to_do.csproj",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\app_to_do.csproj",
+              "RelativeDocumentMoniker": "app_to_do.csproj",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\app_to_do.csproj",
+              "RelativeToolTip": "app_to_do.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-28T00:55:52.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\marci\\source\\repos\\app_to_do\\Views\\Dog\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dog\\Index.cshtml",
+              "ToolTip": "C:\\Users\\marci\\source\\repos\\app_to_do\\Views\\Dog\\Index.cshtml",
+              "RelativeToolTip": "Views\\Dog\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-28T03:10:17.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "dbo.tbl_usuarios.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/pruebas/True/SqlTable/dbo.tbl_usuarios.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/pruebas/True/SqlTable/dbo.tbl_usuarios.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-28T02:44:57.429Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 117,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

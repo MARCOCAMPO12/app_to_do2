@@ -1,0 +1,106 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: #0f0f14;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.welcome-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.welcome-card {
+    background: #1a1a24;
+    border: 1px solid #2a2a38;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    padding: 32px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+    .welcome-card h1 {
+        font-size: 28px;
+        color: #ffffff;
+        margin-bottom: 8px;
+    }
+
+    .welcome-card .usuario {
+        color: #8a8a9a;
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+
+    .welcome-card .status {
+        color: #4ade80;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+.dog-card {
+    background: #1a1a24;
+    border: 1px solid #2a2a38;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    padding: 32px;
+    text-align: center;
+}
+
+    .dog-card h2 {
+        font-size: 22px;
+        color: #ffffff;
+        margin-bottom: 20px;
+    }
+
+.dog-image {
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.dog-error {
+    background: #2a1a1e;
+    color: #f87171;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border: 1px solid #4a2a2e;
+}
+
+.btn-perrito {
+    background: #4f7cff;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+
+    .btn-perrito:hover {
+        background: #3d68e6;
+        transform: translateY(-2px);
+    }
+
+.link-logout {
+    display: inline-block;
+    margin-top: 20px;
+    color: #6b6b7a;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+    .link-logout:hover {
+        color: #8a8a9a;
+        text-decoration: underline;
+    }

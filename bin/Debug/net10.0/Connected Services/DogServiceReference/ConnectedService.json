@@ -1,0 +1,31 @@
+{
+  "ExtendedData": {
+    "inputs": [
+      "http://localhost:61643/DogService.svc"
+    ],
+    "collectionTypes": [
+      "System.Array",
+      "System.Collections.Generic.Dictionary`2"
+    ],
+    "namespaceMappings": [
+      "*, DogServiceReference"
+    ],
+    "references": [
+      "Microsoft.Bcl.Cryptography, {Microsoft.Bcl.Cryptography, 9.0.13}",
+      "Microsoft.Data.SqlClient, {Microsoft.Data.SqlClient, 7.0.1}",
+      "Microsoft.Data.SqlClient.Extensions.Abstractions, {Microsoft.Data.SqlClient.Extensions.Abstractions, 1.0.0}",
+      "Microsoft.Data.SqlClient.Internal.Logging, {Microsoft.Data.SqlClient.Internal.Logging, 1.0.0}",
+      "Microsoft.IdentityModel.Abstractions, {Microsoft.IdentityModel.Abstractions, 8.16.0}",
+      "Microsoft.IdentityModel.JsonWebTokens, {Microsoft.IdentityModel.JsonWebTokens, 8.16.0}",
+      "Microsoft.IdentityModel.Logging, {Microsoft.IdentityModel.Logging, 8.16.0}",
+      "Microsoft.IdentityModel.Protocols, {Microsoft.IdentityModel.Protocols, 8.16.0}",
+      "Microsoft.IdentityModel.Protocols.OpenIdConnect, {Microsoft.IdentityModel.Protocols.OpenIdConnect, 8.16.0}",
+      "Microsoft.IdentityModel.Tokens, {Microsoft.IdentityModel.Tokens, 8.16.0}",
+      "Microsoft.SqlServer.Server, {Microsoft.SqlServer.Server, 1.0.0}",
+      "System.IdentityModel.Tokens.Jwt, {System.IdentityModel.Tokens.Jwt, 8.16.0}",
+      "System.Security.Cryptography.Pkcs, {System.Security.Cryptography.Pkcs, 9.0.13}"
+    ],
+    "targetFramework": "net10.0",
+    "typeReuseMode": "All"
+  }
+}

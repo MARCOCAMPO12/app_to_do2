@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "..\\DogService.WCF\\DogService.WCF.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "app_to_do.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
