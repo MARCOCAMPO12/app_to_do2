@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     min-height: 100vh;
-    background: #0f0f14;
+    background: linear-gradient(135deg, #000000 0%, #0a1128 50%, #001845 100%);
     font-family: 'Segoe UI', Arial, sans-serif;
 }
 
@@ -13,10 +13,10 @@
 }
 
 .welcome-card {
-    background: #1a1a24;
-    border: 1px solid #2a2a38;
+    background: #0d1321;
+    border: 1px solid #1e3a5f;
     border-radius: 16px;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    box-shadow: 0 0 40px rgba(0, 119, 255, 0.1), 0 20px 60px rgba(0,0,0,0.6);
     padding: 32px;
     margin-bottom: 24px;
     text-align: center;
@@ -28,23 +28,16 @@
         margin-bottom: 8px;
     }
 
-    .welcome-card .usuario {
-        color: #8a8a9a;
-        font-size: 15px;
-        margin-bottom: 4px;
-    }
-
-    .welcome-card .status {
-        color: #4ade80;
+    .welcome-card p {
+        color: #6b8cae;
         font-size: 14px;
-        font-weight: 500;
     }
 
 .dog-card {
-    background: #1a1a24;
-    border: 1px solid #2a2a38;
+    background: #0d1321;
+    border: 1px solid #1e3a5f;
     border-radius: 16px;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    box-shadow: 0 0 40px rgba(0, 119, 255, 0.1), 0 20px 60px rgba(0,0,0,0.6);
     padding: 32px;
     text-align: center;
 }
@@ -63,20 +56,21 @@
     border-radius: 12px;
     display: block;
     margin: 0 auto 20px auto;
+    border: 1px solid #1e3a5f;
 }
 
 .dog-error {
-    background: #2a1a1e;
-    color: #f87171;
+    background: #1a0d0d;
+    color: #ff6b6b;
     padding: 14px 20px;
     border-radius: 8px;
     font-size: 14px;
     margin-bottom: 20px;
-    border: 1px solid #4a2a2e;
+    border: 1px solid #3a1e1e;
 }
 
 .btn-perrito {
-    background: #4f7cff;
+    background: #0077ff;
     color: white;
     border: none;
     padding: 12px 28px;
@@ -84,23 +78,24 @@
     font-size: 15px;
     font-weight: 600;
     cursor: pointer;
-    transition: background 0.2s, transform 0.15s;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
 }
 
     .btn-perrito:hover {
-        background: #3d68e6;
+        background: #0062d6;
         transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 119, 255, 0.4);
     }
 
 .link-logout {
     display: inline-block;
     margin-top: 20px;
-    color: #6b6b7a;
+    color: #4a6280;
     font-size: 14px;
     text-decoration: none;
 }
 
     .link-logout:hover {
-        color: #8a8a9a;
+        color: #6b8cae;
         text-decoration: underline;
     }

@@ -7,12 +7,9 @@ namespace app_to_do.Controllers
     public class AccountController : Controller
     {
         private readonly AuthService _authService;
-        private readonly DogWcfClientService _dogService;  
+        private readonly DogWcfClientService _dogService;
 
-        //  AHORA RECIBE DOS SERVICIOS
-        public AccountController(
-            AuthService authService,
-            DogWcfClientService dogService)
+        public AccountController(AuthService authService, DogWcfClientService dogService)
         {
             _authService = authService;
             _dogService = dogService;
@@ -30,31 +27,18 @@ namespace app_to_do.Controllers
             if (!ModelState.IsValid)
                 return View(model);
 
-            bool valido = _authService.ValidarUsuario(
-                model.Usuario ?? "",
-                model.Password ?? "");
+            bool valido = _authService.ValidarUsuario(model.Usuario ?? "", model.Password ?? "");
 
             if (valido)
-            {
-                //  GUARDAR EL USUARIO PARA MOSTRARLO EN WELCOME
-                TempData["Usuario"] = model.Usuario;
                 return RedirectToAction("Welcome");
-            }
 
             return RedirectToAction("Error");
         }
 
-        //  AHORA WELCOME ES ASÍNCRONO Y OBTIENE EL PERRITO
         public async Task<IActionResult> Welcome()
         {
-            ViewBag.Usuario = TempData["Usuario"];
-
             var dogModel = await _dogService.ObtenerPerritoDelDia();
-
-            ViewBag.ImagenPerrito = dogModel.ImagenUrl;
-            ViewBag.MensajePerrito = dogModel.Mensaje;
-
-            return View();
+            return View(dogModel);
         }
 
         public IActionResult Error()

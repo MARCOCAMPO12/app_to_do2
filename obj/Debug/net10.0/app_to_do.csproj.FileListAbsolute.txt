@@ -96,6 +96,7 @@ C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\app_to_do.csproj.CoreCom
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\app_to_do.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\app_to_do.RazorAssemblyInfo.cache
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\app_to_do.RazorAssemblyInfo.cs
+C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\app_to_do.sourcelink.json
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -103,7 +104,6 @@ C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\scopedcss\Views\Shared\_
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\scopedcss\bundle\app_to_do.styles.css
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\scopedcss\projectbundle\app_to_do.bundle.scp.css
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\u9x3azolrz-{0}-u8vuzl7u8k-u8vuzl7u8k.gz
-C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\r3jmbfniev-{0}-4mavix1f1z-4mavix1f1z.gz
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\7anb531w6w-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\d7hf9qi1nv-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\3d470v9jtf-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
@@ -180,4 +180,20 @@ C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\refint\app_to_do.dll
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\app_to_do.pdb
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\app_to_do.genruntimeconfig.cache
 C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\ref\app_to_do.dll
-C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\gaqg2bqpqi-{0}-qop1ktlubt-qop1ktlubt.gz
+C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\r3jmbfniev-{0}-3d7r96zs99-3d7r96zs99.gz
+C:\Users\marci\source\repos\app_to_do\obj\Debug\net10.0\compressed\gaqg2bqpqi-{0}-v1rv50w1kn-v1rv50w1kn.gz
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\BouncyCastle.Cryptography.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\Google.Protobuf.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\K4os.Compression.LZ4.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\K4os.Compression.LZ4.Streams.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\K4os.Hash.xxHash.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\MySql.Data.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\ZstdSharp.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\runtimes\win-x64\native\comerr64.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\runtimes\win-x64\native\gssapi64.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\runtimes\win-x64\native\krb5_64.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\runtimes\win-x64\native\krbcc64.dll
+C:\Users\marci\source\repos\app_to_do\bin\Debug\net10.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll

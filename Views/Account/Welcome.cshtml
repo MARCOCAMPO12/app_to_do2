@@ -1,4 +1,6 @@
-﻿@{
+﻿@model app_to_do.Models.DogViewModel
+
+@{
     ViewData["Title"] = "Bienvenido";
 }
 
@@ -8,23 +10,19 @@
 
     <div class="welcome-card">
         <h1>Bienvenido al sistema</h1>
-        @if (ViewBag.Usuario != null)
-        {
-            <p class="usuario">@ViewBag.Usuario</p>
-        }
-        <p class="status">Inicio de sesión correcto</p>
+        <p>Autenticacion exitosa.</p>
     </div>
 
     <div class="dog-card">
-        <h2>Perrito del día</h2>
+        <h2>Perrito del dia</h2>
 
-        @if (!string.IsNullOrWhiteSpace(ViewBag.ImagenPerrito as string))
+        @if (!string.IsNullOrWhiteSpace(Model.ImagenUrl))
         {
-            <img src="@ViewBag.ImagenPerrito" alt="Perrito del día" class="dog-image" />
+            <img src="@Model.ImagenUrl" alt="Perrito del dia" class="dog-image" />
         }
         else
         {
-            <div class="dog-error">@ViewBag.MensajePerrito</div>
+            <div class="dog-error">@Model.Mensaje</div>
         }
 
         <form asp-controller="Account" asp-action="Welcome" method="get" style="display:inline;">
@@ -32,7 +30,7 @@
         </form>
 
         <br />
-        <a asp-controller="Account" asp-action="Login" class="link-logout">Cerrar sesión</a>
+        <a asp-controller="Account" asp-action="Login" class="link-logout">Cerrar sesion</a>
     </div>
 
 </div>

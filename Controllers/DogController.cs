@@ -16,6 +16,7 @@ namespace app_to_do.Controllers
         public async Task<IActionResult> Index()
         {
             var model = await _dogService.ObtenerPerritoDelDia();
+
             return View(model);
         }
     }

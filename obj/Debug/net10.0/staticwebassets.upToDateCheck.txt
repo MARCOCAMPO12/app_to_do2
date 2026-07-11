@@ -1,6 +1,7 @@
 wwwroot\css\dog.css
 wwwroot\css\login.css
 wwwroot\css\site.css
+wwwroot\css\welcome.css
 wwwroot\favicon.ico
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
@@ -63,10 +64,9 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\css\welcome.css
-C:\Users\marci\source\repos\app_to_do\wwwroot\css\dog.css
 C:\Users\marci\source\repos\app_to_do\wwwroot\css\login.css
-C:\Users\marci\source\repos\app_to_do\wwwroot\css\site.css
+C:\Users\marci\source\repos\app_to_do\wwwroot\lib\jquery\LICENSE.txt
+C:\Users\marci\source\repos\app_to_do\wwwroot\css\welcome.css
 C:\Users\marci\source\repos\app_to_do\wwwroot\favicon.ico
 C:\Users\marci\source\repos\app_to_do\wwwroot\js\site.js
 C:\Users\marci\source\repos\app_to_do\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
@@ -126,6 +126,6 @@ C:\Users\marci\source\repos\app_to_do\wwwroot\lib\jquery\dist\jquery.min.js
 C:\Users\marci\source\repos\app_to_do\wwwroot\lib\jquery\dist\jquery.min.map
 C:\Users\marci\source\repos\app_to_do\wwwroot\lib\jquery\dist\jquery.slim.js
 C:\Users\marci\source\repos\app_to_do\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\marci\source\repos\app_to_do\wwwroot\css\dog.css
 C:\Users\marci\source\repos\app_to_do\wwwroot\lib\jquery\dist\jquery.slim.min.map
-C:\Users\marci\source\repos\app_to_do\wwwroot\lib\jquery\LICENSE.txt
-C:\Users\marci\source\repos\app_to_do\wwwroot\css\welcome.css
+C:\Users\marci\source\repos\app_to_do\wwwroot\css\site.css

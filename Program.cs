@@ -8,7 +8,7 @@ builder.Services.AddControllersWithViews();
 // Registrar AuthService para que pueda ser usado en el controlador
 builder.Services.AddScoped<AuthService>();
 // Registrar DogWcfClientService para el perrito
-builder.Services.AddScoped<DogWcfClientService>();   // ← NUEVA LÍNEA
+builder.Services.AddScoped<DogWcfClientService>();   //  NUEVA LÍNEA
 
 var app = builder.Build();
 

@@ -56,6 +56,10 @@
               "target": "Package",
               "version": "[7.0.1, )"
             },
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[9.7.0, )"
+            },
             "System.ServiceModel.Duplex": {
               "target": "Package",
               "version": "[4.10.*, )"
